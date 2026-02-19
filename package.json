@@ -1,0 +1,10 @@
+{
+  "name": "crowny-rns",
+  "version": "1.0.0",
+  "description": "CrownyOS RNS Server — .crowny / .kps 도메인",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dns": "sudo node server.js"
+  }
+}

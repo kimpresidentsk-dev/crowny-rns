@@ -1,0 +1,65 @@
+{
+  "title": "공공 건강정보",
+  "elements": [
+    {
+      "type": "text",
+      "content": "🏛️ health.kps",
+      "weight": 1
+    },
+    {
+      "type": "tristate",
+      "label": "코로나19",
+      "value": 0
+    },
+    {
+      "type": "tristate",
+      "label": "인플루엔자",
+      "value": -1
+    },
+    {
+      "type": "tristate",
+      "label": "미세먼지",
+      "value": 1
+    },
+    {
+      "type": "tristate",
+      "label": "자외선",
+      "value": 0
+    },
+    {
+      "type": "chart",
+      "title": "건강 지표",
+      "data": [
+        {
+          "label": "감염",
+          "v": -1
+        },
+        {
+          "label": "대기",
+          "v": 2
+        },
+        {
+          "label": "수질",
+          "v": 3
+        },
+        {
+          "label": "식품",
+          "v": 1
+        }
+      ]
+    },
+    {
+      "type": "nav",
+      "items": [
+        {
+          "url": "emergency.kps",
+          "label": "🚨 emergency.kps"
+        },
+        {
+          "url": "home.crowny",
+          "label": "← home.crowny"
+        }
+      ]
+    }
+  ]
+}

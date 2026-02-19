@@ -1,0 +1,47 @@
+{
+  "title": "응급 서비스",
+  "elements": [
+    {
+      "type": "text",
+      "content": "🚨 emergency.kps",
+      "weight": 1
+    },
+    {
+      "type": "tristate",
+      "label": "119 소방/구급",
+      "value": 1
+    },
+    {
+      "type": "tristate",
+      "label": "112 경찰",
+      "value": 1
+    },
+    {
+      "type": "tristate",
+      "label": "재난문자",
+      "value": 1
+    },
+    {
+      "type": "tristate",
+      "label": "대피소",
+      "value": 0
+    },
+    {
+      "type": "text",
+      "content": "Ta(-1) 1트릿 전송 → 즉시 긴급 알림"
+    },
+    {
+      "type": "nav",
+      "items": [
+        {
+          "url": "health.kps",
+          "label": "🏛️ health.kps"
+        },
+        {
+          "url": "home.crowny",
+          "label": "← home.crowny"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "title": "3진 기술 데모",
+  "elements": [
+    {
+      "type": "text",
+      "content": "△ 균형3진법 데모",
+      "weight": 1
+    },
+    {
+      "type": "tristate",
+      "label": "Ti (+1)",
+      "value": 1
+    },
+    {
+      "type": "tristate",
+      "label": "Om (0)",
+      "value": 0
+    },
+    {
+      "type": "tristate",
+      "label": "Ta (-1)",
+      "value": -1
+    },
+    {
+      "type": "chart",
+      "title": "정보 밀도",
+      "data": [
+        {
+          "label": "바이너리",
+          "v": 1
+        },
+        {
+          "label": "3진에뮬",
+          "v": 2
+        },
+        {
+          "label": "3진네이티브",
+          "v": 3
+        }
+      ]
+    },
+    {
+      "type": "nav",
+      "items": [
+        {
+          "url": "home.crowny",
+          "label": "← home.crowny"
+        }
+      ]
+    }
+  ]
+}

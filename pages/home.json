@@ -1,0 +1,76 @@
+{
+  "title": "CrownyOS 홈",
+  "elements": [
+    {
+      "type": "text",
+      "content": "CrownyOS v0.32",
+      "weight": 1
+    },
+    {
+      "type": "text",
+      "content": "균형3진법 컴퓨팅 플랫폼 — RNS 도메인 서비스"
+    },
+    {
+      "type": "tristate",
+      "label": "TVM 729 ISA",
+      "value": 1
+    },
+    {
+      "type": "tristate",
+      "label": "CrownyDB v1.1",
+      "value": 1
+    },
+    {
+      "type": "tristate",
+      "label": "CTP-T 프로토콜",
+      "value": 1
+    },
+    {
+      "type": "tristate",
+      "label": "RNS 도메인 서버",
+      "value": 1
+    },
+    {
+      "type": "tristate",
+      "label": "TritML → HTML 번역",
+      "value": 1
+    },
+    {
+      "type": "nav",
+      "items": [
+        {
+          "url": "medical.crowny",
+          "label": "🏥 medical.crowny"
+        },
+        {
+          "url": "demo.crowny",
+          "label": "△ demo.crowny"
+        },
+        {
+          "url": "health.kps",
+          "label": "🏛️ health.kps"
+        },
+        {
+          "url": "weather.kps",
+          "label": "🌤️ weather.kps"
+        },
+        {
+          "url": "emergency.kps",
+          "label": "🚨 emergency.kps"
+        },
+        {
+          "url": "rns.crowny",
+          "label": "🌐 rns.crowny — 도메인 관리"
+        },
+        {
+          "url": "studio.crowny",
+          "label": "📝 studio.crowny — 페이지 제작"
+        },
+        {
+          "url": "db.crowny",
+          "label": "🗄️ db.crowny — DB 콘솔"
+        }
+      ]
+    }
+  ]
+}

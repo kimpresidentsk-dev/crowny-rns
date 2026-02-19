@@ -1,0 +1,70 @@
+{
+  "title": "의료 모니터링",
+  "elements": [
+    {
+      "type": "text",
+      "content": "🏥 의료 모니터링",
+      "weight": 1
+    },
+    {
+      "type": "tristate",
+      "label": "혈압 120/80",
+      "value": 1
+    },
+    {
+      "type": "tristate",
+      "label": "심박 72bpm",
+      "value": 0
+    },
+    {
+      "type": "tristate",
+      "label": "산소 98%",
+      "value": 1
+    },
+    {
+      "type": "tristate",
+      "label": "체온 38.5°C",
+      "value": -1
+    },
+    {
+      "type": "tristate",
+      "label": "심전도",
+      "value": 1
+    },
+    {
+      "type": "chart",
+      "title": "바이탈",
+      "data": [
+        {
+          "label": "혈압",
+          "v": 3
+        },
+        {
+          "label": "심박",
+          "v": 0
+        },
+        {
+          "label": "산소",
+          "v": 2
+        },
+        {
+          "label": "체온",
+          "v": -2
+        },
+        {
+          "label": "심전도",
+          "v": 4
+        }
+      ]
+    },
+    {
+      "type": "nav",
+      "items": [
+        {
+          "url": "home.crowny",
+          "label": "← home.crowny"
+        }
+      ]
+    }
+  ]
+}

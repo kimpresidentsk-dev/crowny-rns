@@ -1,0 +1,61 @@
+{
+  "title": "기상 정보",
+  "elements": [
+    {
+      "type": "text",
+      "content": "🌤️ weather.kps",
+      "weight": 1
+    },
+    {
+      "type": "tristate",
+      "label": "서울 맑음",
+      "value": 1
+    },
+    {
+      "type": "tristate",
+      "label": "부산 흐림",
+      "value": 0
+    },
+    {
+      "type": "tristate",
+      "label": "제주 폭풍주의",
+      "value": -1
+    },
+    {
+      "type": "tristate",
+      "label": "강원 맑음",
+      "value": 1
+    },
+    {
+      "type": "chart",
+      "title": "기온 편차",
+      "data": [
+        {
+          "label": "서울",
+          "v": 2
+        },
+        {
+          "label": "부산",
+          "v": 1
+        },
+        {
+          "label": "제주",
+          "v": -3
+        },
+        {
+          "label": "강원",
+          "v": 0
+        }
+      ]
+    },
+    {
+      "type": "nav",
+      "items": [
+        {
+          "url": "home.crowny",
+          "label": "← home.crowny"
+        }
+      ]
+    }
+  ]
+}
